@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T05:00:40Z",
+  "generated_at": "2026-11-29T14:53:37Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "王二小",
@@ -105,7 +105,7 @@
       "primary": false,
       "sites_added": 34,
       "sites_skipped": 0,
-      "spider": "http://118.89.172.248:8025/jar/tan.php"
+      "spider": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
       "id": "back-025",

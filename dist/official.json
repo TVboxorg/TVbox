@@ -1533,7 +1533,7 @@
       "quickSearch": 1,
       "filterable": 0,
       "ext": "{\"site\":\"https://www.hjzhencai.top,https://www.huanjuanwp.shop,https://www.aihuajuan.top\"}",
-      "jar": "http://118.89.172.248:8025/jar/tan.php"
+      "jar": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
       "key": "tv_back-023_taopian",
@@ -1938,7 +1938,7 @@
         "type": 0,
         "name": " 简搜"
       },
-      "jar": "http://118.89.172.248:8025/jar/tan.php"
+      "jar": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
       "key": "tv_back-026_ZhiZhenPanCms",
@@ -1948,7 +1948,7 @@
       "searchable": 1,
       "filterable": 1,
       "ext": "{\"site\":[\"http://118.89.172.248:22776\"],\"name\":\"网盘CMS\"}",
-      "jar": "http://118.89.172.248:8025/jar/tan.php"
+      "jar": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
       "key": "tv_back-026_Star2",
@@ -1958,7 +1958,7 @@
       "searchable": 1,
       "filterable": 0,
       "ext": "{\"site\":[\"https://1.star2.cn\"],\"name\":\"剧透社\"}",
-      "jar": "http://118.89.172.248:8025/jar/tan.php"
+      "jar": "http://118.89.172.248:8025/jar/tan2.php"
     }
   ],
   "parses": [
