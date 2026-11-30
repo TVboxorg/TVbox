@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T23:36:52Z",
+  "generated_at": "2026-11-30T05:40:56Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "王二小",
@@ -54,7 +54,7 @@
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
       "primary": false,
       "sites_added": 113,
-      "sites_skipped": 2,
+      "sites_skipped": 1,
       "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar"
     },
     {
@@ -95,7 +95,7 @@
       "primary": false,
       "sites_added": 34,
       "sites_skipped": 0,
-      "spider": "http://118.89.172.248:8025/jar/tan.php"
+      "spider": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
       "id": "back-026",
