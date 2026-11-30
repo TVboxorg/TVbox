@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T05:40:56Z",
+  "generated_at": "2026-11-30T18:01:46Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "王二小",
@@ -88,20 +88,20 @@
       "spider": "https://tv.203511.xyz/jar/fan.txt"
     },
     {
-      "id": "back-012",
-      "name": "二月红接口",
-      "group": "back",
-      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
-      "primary": false,
-      "sites_added": 34,
-      "sites_skipped": 0,
-      "spider": "http://118.89.172.248:8025/jar/tan2.php"
-    },
-    {
       "id": "back-026",
       "name": "1号VIP源",
       "group": "back",
       "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json",
+      "primary": false,
+      "sites_added": 36,
+      "sites_skipped": 0,
+      "spider": "http://118.89.172.248:8025/jar/tan2.php"
+    },
+    {
+      "id": "back-012",
+      "name": "二月红接口",
+      "group": "back",
+      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
       "primary": false,
       "sites_added": 34,
       "sites_skipped": 0,
