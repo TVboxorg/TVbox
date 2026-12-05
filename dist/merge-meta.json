@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-04T12:28:12Z",
+  "generated_at": "2026-12-05T00:29:46Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "王二小",
   "sites": 160,
-  "parses": 48,
-  "lives": 20,
+  "parses": 49,
+  "lives": 23,
   "sources": [
     {
       "id": "pref-001",
@@ -15,7 +15,7 @@
       "primary": true,
       "sites_added": 98,
       "sites_skipped": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg"
     },
     {
       "id": "pref-007",
@@ -65,17 +65,7 @@
       "primary": false,
       "sites_added": 98,
       "sites_skipped": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/03/7261b9feb04150d583764fcbcfa82438.jpg"
-    },
-    {
-      "id": "back-027",
-      "name": "软件内置源",
-      "group": "back",
-      "url": "http://47.96.82.41:5188/api.json",
-      "primary": false,
-      "sites_added": 77,
-      "sites_skipped": 13,
-      "spider": "https://gitee.com/starlinkapi/jar/raw/master/jar/starlink.jar"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg"
     },
     {
       "id": "back-016",
@@ -98,6 +88,26 @@
       "spider": "https://tv.203511.xyz/jar/fan.txt"
     },
     {
+      "id": "back-026",
+      "name": "1号VIP源",
+      "group": "back",
+      "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json",
+      "primary": false,
+      "sites_added": 36,
+      "sites_skipped": 0,
+      "spider": "http://118.89.172.248:8025/jar/tan2.php"
+    },
+    {
+      "id": "back-012",
+      "name": "二月红接口",
+      "group": "back",
+      "url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
+      "primary": false,
+      "sites_added": 34,
+      "sites_skipped": 0,
+      "spider": "http://118.89.172.248:8025/jar/tan2.php"
+    },
+    {
       "id": "back-025",
       "name": "my interface",
       "group": "back",
@@ -106,16 +116,6 @@
       "sites_added": 1,
       "sites_skipped": 1,
       "spider": "https://gitee.com/starlinkapi/jar/raw/master/jar/starlink.jar"
-    },
-    {
-      "id": "back-028",
-      "name": "ok线路2",
-      "group": "back",
-      "url": "https://gist.githubusercontent.com/ph7368/20ee6c7b64d77d82f8f4162cdd04ad61/raw/gistfile1.txt",
-      "primary": false,
-      "sites_added": 1,
-      "sites_skipped": 0,
-      "spider": "https://img2.gelonghui.com/library/e2693-9aa941a0-f96a-40c2-ac23-e6af358d19a7.png"
     }
   ],
   "subscribe": "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json",
