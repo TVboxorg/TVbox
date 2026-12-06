@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:18:40Z",
+  "generated_at": "2026-12-06T15:01:47Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "王二小",
@@ -15,7 +15,7 @@
       "primary": true,
       "sites_added": 98,
       "sites_skipped": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/06/1a22b4445703d74d897dfc2b747172cc.jpg"
     },
     {
       "id": "pref-007",
@@ -53,7 +53,7 @@
       "group": "back",
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
       "primary": false,
-      "sites_added": 114,
+      "sites_added": 113,
       "sites_skipped": 1,
       "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar"
     },
@@ -65,7 +65,7 @@
       "primary": false,
       "sites_added": 98,
       "sites_skipped": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/05/a05377bbe4c01194334e5c49c462436b.jpg"
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/06/1a22b4445703d74d897dfc2b747172cc.jpg"
     },
     {
       "id": "back-016",
@@ -86,6 +86,16 @@
       "sites_added": 15,
       "sites_skipped": 21,
       "spider": "https://tv.203511.xyz/jar/fan.txt"
+    },
+    {
+      "id": "back-026",
+      "name": "1号VIP源",
+      "group": "back",
+      "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json",
+      "primary": false,
+      "sites_added": 36,
+      "sites_skipped": 0,
+      "spider": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
       "id": "back-012",
