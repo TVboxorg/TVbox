@@ -1809,6 +1809,21 @@
       "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar"
     },
     {
+      "key": "tv_back-017_泡沫",
+      "name": "泡沫 • 4K·潇洒",
+      "type": 3,
+      "api": "csp_Pomo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "ext": {
+        "site": [
+          "https://pomo.mom"
+        ]
+      },
+      "timeout": 60,
+      "jar": "https://qist.wyfc.qzz.io/xiaosa/spider.jar"
+    },
+    {
       "key": "tv_back-017_爱盼",
       "name": "爱盼 • 4K·潇洒",
       "type": 3,
@@ -1931,17 +1946,6 @@
       "quickSearch": 0,
       "filterable": 0,
       "ext": "http://127.0.0.1:9978/file/tvfan/token.txt+4k|auto|fhd",
-      "jar": "http://xhztv.top/xhz/Yoursmile.jar"
-    },
-    {
-      "key": "tv_pref-007_csp_Bili",
-      "name": "🅱️哔哩哔哩·小盒子",
-      "type": 3,
-      "api": "csp_Bili",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1,
-      "ext": "http://xhztv.top/xhz/sub/Bili.json",
       "jar": "http://xhztv.top/xhz/Yoursmile.jar"
     }
   ],
