@@ -1,0 +1,26 @@
+name: 接口失效报告
+description: 报告某个接口源长期不可用
+title: "[失效] 源名"
+labels: ["source-down"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: 接口源名称 / id
+      description: sources.yaml 里的 name 或 id，如 back-017 潇洒
+    validations:
+      required: true
+  - type: textarea
+    id: symptom
+    attributes:
+      label: 现象
+      description: 什么时候开始的、报错信息、TVBox 里表现（转圈/无数据/打不开）
+    validations:
+      required: true
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已查看 dist/status.md，该源确实显示 DOWN 或长期不稳定
+          required: true

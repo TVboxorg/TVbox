@@ -1,17 +1,24 @@
 # TVbox — TVBox Interface Index
 
+[![Stars](https://img.shields.io/github/stars/TVboxorg/TVbox?style=flat)](https://github.com/TVboxorg/TVbox/stargazers)
+[![Forks](https://img.shields.io/github/forks/TVboxorg/TVbox?style=flat)](https://github.com/TVboxorg/TVbox/network/members)
+[![License: MIT](https://img.shields.io/github/license/TVboxorg/TVbox)](./LICENSE)
+[![Probe](https://github.com/TVboxorg/TVbox/actions/workflows/probe.yml/badge.svg)](https://github.com/TVboxorg/TVbox/actions/workflows/probe.yml)
+
 **Languages:** [简体中文](README.md) | **English** | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
 > Website: **[tvbox.org](https://www.tvbox.org/)**  
-> Maintained by [TVboxorg](https://github.com/TVboxorg). This repository collects, organizes, and periodically probes available TVBox interface URLs.
+> Maintained by [TVboxorg](https://github.com/TVboxorg). This repository collects TVBox interface URLs and probes their availability every 6 hours.
 
-## Website
+## Three open-source projects
 
-- Home: <https://www.tvbox.org/>
-- Interfaces: <https://www.tvbox.org/portal.php>
-- Apps & downloads: <https://www.tvbox.org/>
+| Project | What it is | Link |
+| --- | --- | --- |
+| **TVbox** (this repo) | Interface index with availability probing | [GitHub](https://github.com/TVboxorg/TVbox) |
+| **tvbox-apps** | Directory of 198 open-source TV apps with official and mirror downloads | [app.tvbox.org](https://app.tvbox.org/) · [GitHub](https://github.com/TVboxorg/tvbox-apps) |
+| **tvbox-yuan** | Compliant free live-TV source directory with daily health checks | [yuan.tvbox.org](https://yuan.tvbox.org/) · [GitHub](https://github.com/TVboxorg/tvbox-yuan) |
 
-Prefer the official website for apps and guides. This repo focuses on **interface lists and availability probing**.
+[tvbox.org](https://www.tvbox.org/) ties the three together; for setup help and tutorials visit the [community](https://www.tvbox.org/forum.php), and for app downloads the [app directory](https://app.tvbox.org/).
 
 ## Subscribe URLs (paste into TVBox)
 
@@ -22,25 +29,17 @@ Prefer the official website for apps and guides. This repo focuses on **interfac
 | Full list + status | `https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/list.json` | View only |
 | Status table | [`dist/status.md`](./dist/status.md) | View only |
 
-`official.json` fetches working public sources and merges `sites` (CMS sources merge directly; CSP sources keep their original `jar` when possible) into one pasteable TVBox config.
-
-If GitHub raw is slow, try mirrors:
-
-```text
-https://cdn.jsdelivr.net/gh/TVboxorg/TVbox@main/dist/official.json
-https://cdn.jsdelivr.net/gh/TVboxorg/TVbox@main/dist/tvbox.json
-```
+`official.json` fetches working public sources and merges their `sites` (CMS sources merge directly; CSP sources keep their original `jar` when possible) into one pasteable TVBox config. If GitHub raw is slow, try the mirror `https://cdn.jsdelivr.net/gh/TVboxorg/TVbox@main/dist/official.json`.
 
 ## Repository layout
 
 | Path | Description |
 | --- | --- |
-| [`sources.yaml`](./sources.yaml) | Manually maintained source list |
-| [`dist/`](./dist/) | Probe results & generated subscribe files (CI) |
-| [`dist/official.json`](./dist/official.json) | Cross-source merged single config |
+| [`sources.yaml`](./sources.yaml) | Manually maintained source list (source of truth) |
+| [`dist/`](./dist/) | Probe results and generated subscribe files (CI, every 6 hours) |
 | [`scripts/probe.py`](./scripts/probe.py) | Probe script |
-| [`scripts/build.py`](./scripts/build.py) | Build list / tvbox / status |
-| [`scripts/merge.py`](./scripts/merge.py) | Merge sites → official.json |
+| [`scripts/build.py`](./scripts/build.py) | Builds list / tvbox / status |
+| [`scripts/merge.py`](./scripts/merge.py) | Merges sites into official.json |
 
 ## Run locally
 
@@ -53,16 +52,13 @@ python3 scripts/merge.py
 ## Disclaimer
 
 - This repository **only aggregates third-party public interface URLs** and probes connectivity/format. It does **not** host or distribute media content.
-- Sources are maintained by third parties; availability changes. Probe results are for reference only.
-- Follow local laws and platform terms.
-- Apps, tutorials, and community: [https://www.tvbox.org/](https://www.tvbox.org/)
+- Sources are maintained by third parties and availability changes; probe results are for reference only. Long-dead sources are disabled (`enabled: false`), not deleted.
+- Please follow local laws and platform terms.
 
 ## Contributing
 
-1. Edit `sources.yaml` (`name` / `url` / `group` / `desc`)
-2. Open a PR or Issue
-3. GitHub Actions probes on a schedule and refreshes `dist/`
+See [CONTRIBUTING.md](./CONTRIBUTING.md): edit `sources.yaml` and open a PR, or use the issue templates to report a dead source or suggest a new one. Public interfaces only — no cracks or shared paid accounts.
 
 ## License
 
-Docs and lists are published for indexing purposes. Third-party interfaces remain copyrighted by their authors.
+Code and docs are released under the [MIT License](./LICENSE); third-party interfaces remain copyrighted by their authors.

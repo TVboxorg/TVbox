@@ -14,28 +14,28 @@ sources:
     group: pref
     url: "https://tv.xn--yhqu5zs87a.top"
     desc: 常规线路，推荐瓜子、金牌等线路
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: pref-003
     name: 饭太硬
     group: pref
     url: "http://www.饭太硬.net/tv"
     desc: 混合线路，推荐荐片等线路
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: pref-004
     name: 肥猫
     group: pref
     url: "http://肥猫.net/"
     desc: 混合线路，推荐肥猫、瓜子、金牌等线路
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: pref-005
     name: 少儿频道
     group: pref
     url: "https://jihulab.com/ymz1231/xymz/-/raw/main/ymshaoer"
     desc: 常规线路，启蒙、少儿、小/初/高
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: pref-006
     name: 俊哥
@@ -56,21 +56,21 @@ sources:
     group: pref
     url: "https://9xi4o.tk/0725.json"
     desc: 混合线路，可用性较差
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: pref-009
     name: 无意云
     group: pref
     url: "https://ym.wya6.cn/"
     desc: 混合线路，若不用网盘的话可以选排序靠后的线路，画质较高
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: pref-010
     name: 欧歌接口
     group: pref
     url: "https://xn--sdds-rp5imh.v.nxog.top/apitv.php?id=3"
     desc: 常规影视线路
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: back-011
     name: 小盒子4K
@@ -91,21 +91,21 @@ sources:
     group: back
     url: "https://tv.nxog.top/m/111.php?ou=公众号欧歌app&mz=index&jar=index&123&b=tv"
     desc: 欧歌免费公用线路
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: back-014
     name: 王二小接口
     group: back
     url: "http://tvbox.xn--4kq62z5rby2qupq9ub.top/"
     desc: 王二小备用线路
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: back-015
     name: 王二小放牛娃
     group: back
     url: "http://tv.999888987.xyz"
     desc: 王二小网盘备用源
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: back-016
     name: 饭太硬
@@ -133,14 +133,14 @@ sources:
     group: back
     url: "http://xn--5mqx81b535a.com/"
     desc: 通用影视线路
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: back-020
     name: fmys
     group: back
     url: "http://fmys.top/fmys.json"
     desc: 综合聚合线路
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: back-021
     name: 饭太硬备用
@@ -154,7 +154,7 @@ sources:
     group: back
     url: "https://www.iyouhun.com/tv/wex"
     desc: 全新综合聚合源
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: back-023
     name: ok线路1
@@ -252,14 +252,14 @@ sources:
     group: back
     url: "https://bitbucket.org/xduo/duoapi/raw/master/xpg.json"
     desc: Bitbucket托管苹果影视源
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: back-037
     name: 66号GitCode源
     group: back
     url: "https://raw.gitcode.com/jvftibcs-jbduyh/021/raw/main/18.json"
     desc: 国内Gitee类静态影视接口
-    enabled: true
+    enabled: false  # 2026-12-16 停用：近40轮探测（约3周）连续 DOWN
 
   - id: back-038
     name: 金鹰

@@ -1,46 +1,45 @@
 # TVbox — TVBox インターフェース一覧
 
+[![Stars](https://img.shields.io/github/stars/TVboxorg/TVbox?style=flat)](https://github.com/TVboxorg/TVbox/stargazers)
+[![Forks](https://img.shields.io/github/forks/TVboxorg/TVbox?style=flat)](https://github.com/TVboxorg/TVbox/network/members)
+[![License: MIT](https://img.shields.io/github/license/TVboxorg/TVbox)](./LICENSE)
+[![Probe](https://github.com/TVboxorg/TVbox/actions/workflows/probe.yml/badge.svg)](https://github.com/TVboxorg/TVbox/actions/workflows/probe.yml)
+
 **Languages:** [简体中文](README.md) | [English](README.en.md) | [繁體中文](README.zh-TW.md) | **日本語** | [한국어](README.ko.md)
 
 > 公式サイト：**[tvbox.org](https://www.tvbox.org/)**  
-> [TVboxorg](https://github.com/TVboxorg) が管理。利用可能な TVBox インターフェース URL を収集・整理し、定期的に死活監視します。
+> [TVboxorg](https://github.com/TVboxorg) がメンテナンスするリポジトリです。TVBox のインターフェース URL を集め、6 時間ごとに可用性をチェックします。
 
-## 公式サイト
+## 3 つのオープンソースプロジェクト
 
-- ホーム：<https://www.tvbox.org/>
-- インターフェース：<https://www.tvbox.org/portal.php>
-- アプリ／ダウンロード：<https://www.tvbox.org/>
+| プロジェクト | 内容 | リンク |
+| --- | --- | --- |
+| **TVbox**（本リポジトリ） | インターフェース一覧と可用性チェック | [GitHub](https://github.com/TVboxorg/TVbox) |
+| **tvbox-apps** | オープンソース TV アプリ 198 本のディレクトリ（公式＋ミラー配布） | [app.tvbox.org](https://app.tvbox.org/) · [GitHub](https://github.com/TVboxorg/tvbox-apps) |
+| **tvbox-yuan** | 権利関係の明確な無料ライブ配信ソース集、毎日ヘルスチェック | [yuan.tvbox.org](https://yuan.tvbox.org/) · [GitHub](https://github.com/TVboxorg/tvbox-yuan) |
 
-ソフトや案内は公式サイトを優先してください。本リポジトリは**インターフェース一覧と可用性の検知**に特化しています。
+[tvbox.org](https://www.tvbox.org/) が 3 つの入口です。設定の相談やチュートリアルは[コミュニティ](https://www.tvbox.org/forum.php)、アプリの入手は[アプリディレクトリ](https://app.tvbox.org/)へ。
 
 ## 購読 URL（TVBox に貼り付け）
 
 | 用途 | URL | 貼り付け先 |
 | --- | --- | --- |
-| **統合シングル設定（推奨）** | `https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json` | 設定／インターフェース |
-| マルチリポジトリ一覧 | `https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/tvbox.json` | マルチ倉庫 |
-| 完全一覧＋状態 | `https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/list.json` | 閲覧のみ |
+| **統合シングル設定（推奨）** | `https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json` | 設定 / インターフェース |
+| マルチリポジトリ一覧 | `https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/tvbox.json` | マルチリポジトリ |
+| 全一覧＋状態 | `https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/list.json` | 閲覧のみ |
 | 状態表 | [`dist/status.md`](./dist/status.md) | 閲覧のみ |
 
-`official.json` は稼働中の公開ソースを取得し、`sites` を横断マージします（CMS はそのまま、CSP は可能な限り元の `jar` を付与）。
-
-GitHub raw が遅い場合はミラーを試してください：
-
-```text
-https://cdn.jsdelivr.net/gh/TVboxorg/TVbox@main/dist/official.json
-https://cdn.jsdelivr.net/gh/TVboxorg/TVbox@main/dist/tvbox.json
-```
+`official.json` は利用可能な公開ソースを取得し、`sites` を統合します（CMS ソースはそのまま統合、CSP ソースは元の `jar` を可能な限り保持）。raw が遅い場合はミラー `https://cdn.jsdelivr.net/gh/TVboxorg/TVbox@main/dist/official.json` をお試しください。
 
 ## リポジトリ構成
 
 | パス | 説明 |
 | --- | --- |
-| [`sources.yaml`](./sources.yaml) | 手動管理のソース一覧 |
-| [`dist/`](./dist/) | 検知結果と生成ファイル（CI） |
-| [`dist/official.json`](./dist/official.json) | 横断統合シングル設定 |
-| [`scripts/probe.py`](./scripts/probe.py) | 検知スクリプト |
-| [`scripts/build.py`](./scripts/build.py) | list / tvbox / status 生成 |
-| [`scripts/merge.py`](./scripts/merge.py) | sites 統合 → official.json |
+| [`sources.yaml`](./sources.yaml) | 手動メンテナンスのソース一覧（正データ） |
+| [`dist/`](./dist/) | チェック結果と生成ファイル（CI、6 時間ごと） |
+| [`scripts/probe.py`](./scripts/probe.py) | チェックスクリプト |
+| [`scripts/build.py`](./scripts/build.py) | list / tvbox / status を生成 |
+| [`scripts/merge.py`](./scripts/merge.py) | sites を official.json に統合 |
 
 ## ローカル実行
 
@@ -52,17 +51,14 @@ python3 scripts/merge.py
 
 ## 免責事項
 
-- 本リポジトリは**第三者の公開インターフェース URL の集約と疎通／形式検知のみ**を行い、映像・配信コンテンツ自体は**ホスト／配布しません**。
-- ソースは第三者が管理し、可用性は変動します。検知結果は参考情報です。
-- 現地の法令および利用規約を守ってください。
-- アプリ・チュートリアル・コミュニティ：[https://www.tvbox.org/](https://www.tvbox.org/)
+- 本リポジトリは**第三者の公開インターフェース URL を集約**し、接続性と形式をチェックするだけです。映像コンテンツの**ホスティングや配布は行いません**。
+- ソースは第三者が管理しており、可用性は変わります。チェック結果は参考情報です。長期間使えないソースは削除せず無効化（`enabled: false`）します。
+- 現地の法律と各プラットフォームの規約を守ってください。
 
-## コントリビュート
+## コントリビューション
 
-1. `sources.yaml` を編集（`name` / `url` / `group` / `desc`）
-2. PR または Issue を作成
-3. Actions が定期実行し `dist/` を更新します
+[CONTRIBUTING.md](./CONTRIBUTING.md) を参照してください。`sources.yaml` を編集して PR を送るか、Issue テンプレートで障害報告・追加提案ができます。公開インターフェースのみ受け付け、クラックや有料アカウント共有は対象外です。
 
 ## License
 
-文書と一覧は整理・公開目的です。第三者インターフェースの権利は各作者に帰属します。
+コードとドキュメントは [MIT License](./LICENSE) です。第三者のインターフェースの著作権は各作者に帰属します。

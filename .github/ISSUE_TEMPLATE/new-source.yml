@@ -1,0 +1,32 @@
+name: 新增接口建议
+description: 建议收录一个新的公开接口源
+title: "[新增] 源名"
+labels: ["new-source"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 接口源名称
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: 接口 URL
+      description: 完整的 http(s) 地址，应返回 TVBox 配置格式
+    validations:
+      required: true
+  - type: textarea
+    id: desc
+    attributes:
+      label: 线路说明
+      description: 特点、适合人群、维护者主页（如有）
+  - type: checkboxes
+    id: compliance
+    attributes:
+      label: 合规确认
+      options:
+        - label: 这是公开接口，不需要登录凭证，不是破解/解锁/付费共享账号类
+          required: true
+        - label: 我已亲自验证该 URL 能返回 TVBox 配置格式
+          required: true
