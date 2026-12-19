@@ -2945,7 +2945,7 @@
       "logo": "https://epg.112114.xyz/logo/{name}.png"
     },
     {
-      "name": "Supprise0901",
+      "name": "Supprise",
       "type": 0,
       "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "playerType": 2
