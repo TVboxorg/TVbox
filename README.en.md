@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/github/license/TVboxorg/TVbox)](./LICENSE)
 [![Probe](https://github.com/TVboxorg/TVbox/actions/workflows/probe.yml/badge.svg)](https://github.com/TVboxorg/TVbox/actions/workflows/probe.yml)
 
-**Languages:** [简体中文](README.md) | **English** | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
+**Languages:** [简体中文](README.zh-CN.md) | **English** | [繁體中文](README.zh-TW.md) | [日本語](README.ja.md) | [한국어](README.ko.md)
 
 > Website: **[tvbox.org](https://www.tvbox.org/)**  
 > Maintained by [TVboxorg](https://github.com/TVboxorg). This repository collects TVBox interface URLs and probes their availability every 6 hours.
@@ -24,12 +24,12 @@
 
 | Purpose | URL | Where to paste |
 | --- | --- | --- |
-| **Merged single config (recommended)** | `https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json` | Config / Interface |
+| **Merged single config (recommended)** | `https://www.tvbox.org/cfg/official.json` | Config / Interface |
 | Multi-repo list | `https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/tvbox.json` | Multi-repo / Store |
 | Full list + status | `https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/list.json` | View only |
 | Status table | [`dist/status.md`](./dist/status.md) | View only |
 
-`official.json` fetches working public sources and merges their `sites` (CMS sources merge directly; CSP sources keep their original `jar` when possible) into one pasteable TVBox config. If GitHub raw is slow, try the mirror `https://cdn.jsdelivr.net/gh/TVboxorg/TVbox@main/dist/official.json`.
+`official.json` fetches working public sources and merges their `sites` (CMS sources merge directly; CSP sources keep their original `jar` when possible) into one pasteable TVBox config. Mirrors: GitHub raw `https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json` and jsDelivr `https://cdn.jsdelivr.net/gh/TVboxorg/TVbox@main/dist/official.json`.
 
 ## Repository layout
 
