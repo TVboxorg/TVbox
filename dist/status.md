@@ -2,31 +2,31 @@
 
 - 官网：https://www.tvbox.org/
 - 仓库：https://github.com/TVboxorg/TVbox
-- 生成时间（UTC）：`2026-12-22T13:19:34Z`
+- 生成时间（UTC）：`2026-12-22T22:40:55Z`
 - 可用：**21** / 23
 
 | 状态 | 分组 | 名称 | 耗时 | 说明 |
 | --- | --- | --- | --- | --- |
-| UP | pref | 王二小 | 884ms | 混合线路，以网盘(4K)为主，适合网盘VIP用户 |
-| UP | pref | 俊哥 | 913ms | 常规线路 |
-| UP | pref | 小盒子 | 227ms | 常规线路 |
-| UP | back | 小盒子4K | 65ms | 4K高清线路 |
-| UP | back | 二月红接口 | 1694ms | 综合影视源 |
-| UP | back | 饭太硬 | 102ms | 混合线路，推荐荐片等线路 |
-| UP | back | 潇洒 | 69ms | 综合高清线路 |
-| UP | back | 牛二 | 590ms | 网盘4K混合线路 |
-| DOWN | back | 饭太硬备用 | 440ms | 饭太硬备用访问地址 |
-| UP | back | ok线路1 | 254ms | 稳定通用影视源 |
-| UP | back | 荐片 | 187ms | 荐片高清专用线路 |
-| UP | back | my interface | 386ms | 自建本地接口源 |
-| UP | back | 1号VIP源 | 1347ms | VIP付费影视线路 |
-| UP | back | 软件内置源 | 1217ms | 本地端口服务接口 |
-| UP | back | ok线路2 | 101ms | Gist托管备用源 |
-| UP | back | 11号托管源 | 29ms | Github静态加速源 |
-| UP | back | 摸鱼儿 | 524ms | 鱼影视专用线路 |
-| DOWN | back | sss公用源 | 413ms | 长期稳定通用线路 |
-| UP | back | 牛儿 | 150ms | 牛二同站备用wex源 |
-| UP | back | 拾光 | 67ms | SVIP高清影视托管源 |
-| UP | back | 神秘大佬 | 218ms | Github加速聚合综合源 |
-| UP | back | 潇洒Github备用 | 106ms | 潇洒线路镜像加速地址 |
-| UP | back | 金鹰 | 1558ms | 金鹰影视专用聚合线路 |
+| UP | pref | 王二小 | 366ms | 混合线路，以网盘(4K)为主，适合网盘VIP用户 |
+| UP | pref | 俊哥 | 812ms | 常规线路 |
+| UP | pref | 小盒子 | 242ms | 常规线路 |
+| UP | back | 小盒子4K | 132ms | 4K高清线路 |
+| UP | back | 二月红接口 | 1278ms | 综合影视源 |
+| UP | back | 饭太硬 | 181ms | 混合线路，推荐荐片等线路 |
+| UP | back | 潇洒 | 83ms | 综合高清线路 |
+| UP | back | 牛二 | 360ms | 网盘4K混合线路 |
+| DOWN | back | 饭太硬备用 | 371ms | 饭太硬备用访问地址 |
+| UP | back | ok线路1 | 288ms | 稳定通用影视源 |
+| UP | back | 荐片 | 188ms | 荐片高清专用线路 |
+| UP | back | my interface | 394ms | 自建本地接口源 |
+| UP | back | 1号VIP源 | 1244ms | VIP付费影视线路 |
+| UP | back | 软件内置源 | 567ms | 本地端口服务接口 |
+| UP | back | ok线路2 | 124ms | Gist托管备用源 |
+| UP | back | 11号托管源 | 225ms | Github静态加速源 |
+| UP | back | 摸鱼儿 | 337ms | 鱼影视专用线路 |
+| DOWN | back | sss公用源 | 348ms | 长期稳定通用线路 |
+| UP | back | 牛儿 | 338ms | 牛二同站备用wex源 |
+| UP | back | 拾光 | 99ms | SVIP高清影视托管源 |
+| UP | back | 神秘大佬 | 235ms | Github加速聚合综合源 |
+| UP | back | 潇洒Github备用 | 152ms | 潇洒线路镜像加速地址 |
+| UP | back | 金鹰 | 1012ms | 金鹰影视专用聚合线路 |
