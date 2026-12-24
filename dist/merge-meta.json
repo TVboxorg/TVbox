@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T22:29:07Z",
+  "generated_at": "2026-12-24T04:31:45Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "王二小",
   "sites": 160,
   "parses": 49,
-  "lives": 24,
+  "lives": 25,
   "sources": [
     {
       "id": "pref-001",
@@ -76,6 +76,16 @@
       "sites_added": 46,
       "sites_skipped": 3,
       "spider": "https://qist.wyfc.qzz.io/jar/fan.txt"
+    },
+    {
+      "id": "back-026",
+      "name": "1号VIP源",
+      "group": "back",
+      "url": "https://700sjro44343.vicp.fun/vip/vip/tv.json",
+      "primary": false,
+      "sites_added": 37,
+      "sites_skipped": 0,
+      "spider": "http://118.89.172.248:8025/jar/tan2.php"
     },
     {
       "id": "back-024",
