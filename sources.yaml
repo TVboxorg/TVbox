@@ -147,7 +147,7 @@ sources:
     group: back
     url: "https://fty.888484.xyz/tv"
     desc: 饭太硬备用访问地址
-    enabled: true
+    enabled: false  # 2026-12-25 停用：12-14 至 12-24 抽样探测连续 DOWN
 
   - id: back-022
     name: 新接口
@@ -217,7 +217,7 @@ sources:
     group: back
     url: "http://www.xn--sss604efuw.net/tv"
     desc: 长期稳定通用线路
-    enabled: true
+    enabled: false  # 2026-12-25 停用：12-14 至 12-24 抽样探测连续 DOWN
 
   - id: back-032
     name: 牛儿
