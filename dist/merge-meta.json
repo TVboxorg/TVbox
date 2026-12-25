@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-25T04:11:35Z",
+  "generated_at": "2026-12-25T12:56:11Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "王二小",
   "sites": 160,
   "parses": 38,
-  "lives": 24,
+  "lives": 23,
   "sources": [
     {
       "id": "pref-001",
@@ -58,14 +58,24 @@
       "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg"
     },
     {
+      "id": "back-025",
+      "name": "my interface",
+      "group": "back",
+      "url": "http://124.223.214.31:8/api.json",
+      "primary": false,
+      "sites_added": 65,
+      "sites_skipped": 0,
+      "spider": "https://gitee.com/starlinkapi/pan/raw/master/jar/wxb.jar?v=1"
+    },
+    {
       "id": "back-027",
       "name": "软件内置源",
       "group": "back",
       "url": "http://47.96.82.41:5188/api.json",
       "primary": false,
-      "sites_added": 77,
-      "sites_skipped": 13,
-      "spider": "https://gitee.com/starlinkapi/jar/raw/master/jar/starlink.jar"
+      "sites_added": 65,
+      "sites_skipped": 0,
+      "spider": "https://gitee.com/starlinkapi/pan/raw/master/jar/wxb.jar?v=1"
     },
     {
       "id": "back-016",
@@ -106,16 +116,6 @@
       "sites_added": 34,
       "sites_skipped": 0,
       "spider": "http://118.89.172.248:8025/jar/tan2.php"
-    },
-    {
-      "id": "back-025",
-      "name": "my interface",
-      "group": "back",
-      "url": "http://124.223.214.31:8/api.json",
-      "primary": false,
-      "sites_added": 1,
-      "sites_skipped": 1,
-      "spider": "https://gitee.com/starlinkapi/jar/raw/master/jar/starlink.jar"
     }
   ],
   "subscribe": "https://raw.githubusercontent.com/TVboxorg/TVbox/main/dist/official.json",
