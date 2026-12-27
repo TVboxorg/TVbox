@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-27T12:30:12Z",
+  "generated_at": "2026-12-27T21:46:58Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
-  "primary": "王二小",
+  "primary": "小盒子",
   "sites": 160,
-  "parses": 49,
-  "lives": 25,
+  "parses": 46,
+  "lives": 24,
   "sources": [
-    {
-      "id": "pref-001",
-      "name": "王二小",
-      "group": "pref",
-      "url": "https://9280.kstore.vip/newwex.json",
-      "primary": true,
-      "sites_added": 99,
-      "sites_skipped": 0,
-      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg"
-    },
     {
       "id": "pref-007",
       "name": "小盒子",
       "group": "pref",
       "url": "http://xhztv.top/xhz",
+      "primary": true,
+      "sites_added": 123,
+      "sites_skipped": 0,
+      "spider": "http://150.158.52.248/tgyg/spider.jar"
+    },
+    {
+      "id": "pref-001",
+      "name": "王二小",
+      "group": "pref",
+      "url": "https://9280.kstore.vip/newwex.json",
       "primary": false,
-      "sites_added": 50,
-      "sites_skipped": 4,
-      "spider": "http://xhztv.top/xhz/Yoursmile.jar"
+      "sites_added": 99,
+      "sites_skipped": 0,
+      "spider": "http://oss4liview.moji.com/thd_file/2026/12/24/8c3038c1f362ca21a4420512ef464c4d.jpg"
     },
     {
       "id": "pref-006",
