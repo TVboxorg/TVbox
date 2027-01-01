@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T04:56:37Z",
+  "generated_at": "2027-01-01T14:20:40Z",
   "homepage": "https://www.tvbox.org/",
   "repo": "https://github.com/TVboxorg/TVbox",
   "primary": "小盒子",
@@ -53,7 +53,7 @@
       "group": "back",
       "url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
       "primary": false,
-      "sites_added": 110,
+      "sites_added": 105,
       "sites_skipped": 1,
       "spider": "https://qist.wyfc.qzz.io/xiaosa/spider.jar"
     },
