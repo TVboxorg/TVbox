@@ -2,29 +2,29 @@
 
 - 官网：https://www.tvbox.org/
 - 仓库：https://github.com/TVboxorg/TVbox
-- 生成时间（UTC）：`2027-01-02T04:28:55Z`
+- 生成时间（UTC）：`2027-01-02T12:53:35Z`
 - 可用：**21** / 21
 
 | 状态 | 分组 | 名称 | 耗时 | 说明 |
 | --- | --- | --- | --- | --- |
-| UP | pref | 王二小 | 597ms | 混合线路，以网盘(4K)为主，适合网盘VIP用户 |
-| UP | pref | 俊哥 | 1054ms | 常规线路 |
-| UP | pref | 小盒子 | 437ms | 常规线路 |
-| UP | back | 小盒子4K | 219ms | 4K高清线路 |
-| UP | back | 二月红接口 | 2022ms | 综合影视源 |
-| UP | back | 饭太硬 | 287ms | 混合线路，推荐荐片等线路 |
-| UP | back | 潇洒 | 89ms | 综合高清线路 |
-| UP | back | 牛二 | 848ms | 网盘4K混合线路 |
-| UP | back | ok线路1 | 254ms | 稳定通用影视源 |
-| UP | back | 荐片 | 99ms | 荐片高清专用线路 |
-| UP | back | my interface | 794ms | 自建本地接口源 |
-| UP | back | 1号VIP源 | 1683ms | VIP付费影视线路 |
-| UP | back | 软件内置源 | 714ms | 本地端口服务接口 |
-| UP | back | ok线路2 | 93ms | Gist托管备用源 |
-| UP | back | 11号托管源 | 40ms | Github静态加速源 |
-| UP | back | 摸鱼儿 | 757ms | 鱼影视专用线路 |
-| UP | back | 牛儿 | 600ms | 牛二同站备用wex源 |
-| UP | back | 拾光 | 129ms | SVIP高清影视托管源 |
-| UP | back | 神秘大佬 | 140ms | Github加速聚合综合源 |
-| UP | back | 潇洒Github备用 | 116ms | 潇洒线路镜像加速地址 |
-| UP | back | 金鹰 | 1412ms | 金鹰影视专用聚合线路 |
+| UP | pref | 王二小 | 375ms | 混合线路，以网盘(4K)为主，适合网盘VIP用户 |
+| UP | pref | 俊哥 | 2616ms | 常规线路 |
+| UP | pref | 小盒子 | 161ms | 常规线路 |
+| UP | back | 小盒子4K | 75ms | 4K高清线路 |
+| UP | back | 二月红接口 | 2308ms | 综合影视源 |
+| UP | back | 饭太硬 | 153ms | 混合线路，推荐荐片等线路 |
+| UP | back | 潇洒 | 72ms | 综合高清线路 |
+| UP | back | 牛二 | 377ms | 网盘4K混合线路 |
+| UP | back | ok线路1 | 199ms | 稳定通用影视源 |
+| UP | back | 荐片 | 79ms | 荐片高清专用线路 |
+| UP | back | my interface | 1910ms | 自建本地接口源 |
+| UP | back | 1号VIP源 | 1155ms | VIP付费影视线路 |
+| UP | back | 软件内置源 | 611ms | 本地端口服务接口 |
+| UP | back | ok线路2 | 369ms | Gist托管备用源 |
+| UP | back | 11号托管源 | 65ms | Github静态加速源 |
+| UP | back | 摸鱼儿 | 373ms | 鱼影视专用线路 |
+| UP | back | 牛儿 | 325ms | 牛二同站备用wex源 |
+| UP | back | 拾光 | 91ms | SVIP高清影视托管源 |
+| UP | back | 神秘大佬 | 106ms | Github加速聚合综合源 |
+| UP | back | 潇洒Github备用 | 81ms | 潇洒线路镜像加速地址 |
+| UP | back | 金鹰 | 4498ms | 金鹰影视专用聚合线路 |
